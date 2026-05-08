@@ -1,0 +1,15 @@
+.address {
+  font-size: 0.75rem;
+  font-style: normal;
+  display: flex;
+  column-gap: 12px;
+  max-width: 151px;
+}
+
+.address::before {
+  content: "";
+  background: url(/assets/icons/mesto.svg) center / contain no-repeat;
+  width: 17px;
+  height: 23px;
+  flex-shrink: 0;
+}

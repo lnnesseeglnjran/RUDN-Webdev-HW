@@ -1,0 +1,15 @@
+.grid {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(373px, 1fr));
+  gap: 9px;
+  padding-inline: 15px;
+}
+
+@media (max-width: 670px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

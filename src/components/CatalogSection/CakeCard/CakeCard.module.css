@@ -1,0 +1,92 @@
+.card {
+  color: var(--color-dark);
+  border: 1px solid #f2f6fa;
+  border-radius: 10px;
+  transition-duration: 0.2s;
+  background-color: var(--color-light);
+  position: relative;
+  overflow: hidden;
+}
+
+.image {
+  vertical-align: middle;
+  height: auto;
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.content {
+  padding-block: 50px;
+  display: flex;
+  flex-direction: column;
+  padding-inline: 34px;
+}
+
+.name {
+  font-size: clamp(22px, 2vw, 24px);
+  font-weight: 700;
+  margin: 0;
+  margin-bottom: 12px;
+  line-height: 1.43;
+}
+
+.description {
+  max-width: 240px;
+  font-size: clamp(12px, 2vw, 14px);
+  margin: 0;
+  margin-bottom: 24px;
+}
+
+.price {
+  font-size: clamp(14px, 2vw, 24px);
+  color: #434b53;
+  font-weight: 500;
+  margin-bottom: 14px;
+}
+
+.orderBtn {
+  max-width: 163px;
+  padding-block: 20px;
+  display: block;
+  background-color: var(--color-yellow);
+  text-align: center;
+  transition-duration: 0.2s;
+  border-radius: 8px;
+  color: var(--color-dark);
+  font-size: 1.125rem;
+  line-height: 1.52;
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-family-base);
+}
+
+@media (hover: hover) {
+  .orderBtn:hover {
+    background-color: var(--color-dark);
+    color: var(--color-light);
+    scale: 1.03;
+  }
+}
+
+@media (max-width: 670px) {
+  .content {
+    padding-inline: 10px;
+    text-align: center;
+  }
+
+  .description {
+    max-width: 100%;
+    font-size: 18px;
+  }
+
+  .price {
+    max-width: 100%;
+    font-size: 30px;
+  }
+
+  .orderBtn {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,141 @@
+.hero {
+  background:
+    url(/assets/hero/dk1.png) left -95px top 202px / 281px 281px no-repeat,
+    url(/assets/hero/dk2.png) right -90px top 109px / 233px 235px no-repeat,
+    url(/assets/hero/dk3.png) left -95px bottom -50px / 393px 399px no-repeat,
+    url(/assets/hero/dk4.png) bottom 90px right 183px / 273px 275px no-repeat,
+    url(/assets/hero/PE1.jpg) center / cover no-repeat;
+  padding-top: clamp(50px, 6.1vw, 118px);
+  padding-bottom: min(24.1vw, 465px);
+  overflow: hidden;
+  position: relative;
+}
+
+.container {
+  width: 100%;
+  max-width: calc(var(--container-width) + var(--container-padding-x) * 2);
+  padding-inline: var(--container-padding-x);
+  margin-inline: auto;
+}
+
+.inner {
+  padding-top: 188px;
+}
+
+.label {
+  background-color: #f2f6fa;
+  max-width: 132px;
+  color: var(--color-dark);
+  text-align: center;
+  padding-block: 10px;
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  line-height: 1.5;
+  border-radius: 5px;
+  letter-spacing: 0.1em;
+  margin-bottom: 2vw;
+}
+
+.title {
+  font-size: clamp(32px, 4.04vw, 48px);
+  line-height: 1.25;
+  font-weight: 700;
+  margin: 0;
+  margin-bottom: 2vw;
+  max-width: 13.47em;
+}
+
+.subtitle {
+  font-size: clamp(15px, 2.01vw, 24px);
+  line-height: 1.43;
+  max-width: 22.6em;
+  margin: 0;
+  margin-bottom: 3.35vw;
+}
+
+.cta {
+  display: flex;
+  align-items: center;
+  column-gap: 20px;
+}
+
+.ctaBtn {
+  display: block;
+  background-color: var(--color-yellow);
+  padding-block: 30px;
+  text-align: center;
+  transition-duration: 0.2s;
+  border-radius: 8px;
+  color: var(--color-dark);
+  font-size: 1.125rem;
+  line-height: 1.52;
+  width: 100%;
+  max-width: 277px;
+  text-decoration: none;
+}
+
+.ctaHint {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  max-width: 150px;
+}
+
+@media (hover: hover) {
+  .ctaBtn:hover {
+    background-color: var(--color-dark);
+    color: var(--color-light);
+    scale: 1.03;
+  }
+}
+
+@media (max-width: 1315px) {
+  .hero {
+    background:
+      url(/assets/hero/dk1.png) left -95px top 202px / 281px 281px no-repeat,
+      url(/assets/hero/dk2.png) right -90px top 200px / 233px 235px no-repeat,
+      url(/assets/hero/dk3.png) left -250px bottom -100px / 393px 399px no-repeat,
+      url(/assets/hero/dk4.png) bottom right -100px / 273px 275px no-repeat,
+      url(/assets/hero/PE1.jpg) center / cover no-repeat;
+  }
+
+  .cta {
+    flex-direction: column;
+    align-items: start;
+    row-gap: 20px;
+  }
+
+  .ctaHint {
+    background-color: rgba(0, 0, 0, 0.3);
+    max-width: 100%;
+    border-radius: 8px;
+    padding: 20px;
+  }
+}
+
+@media (max-width: 670px) {
+  .inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .label {
+    width: 100%;
+  }
+
+  .cta {
+    flex-direction: column-reverse;
+    align-items: center;
+    row-gap: 20px;
+    width: 100%;
+  }
+
+  .ctaBtn {
+    max-width: 100%;
+  }
+
+  .ctaHint {
+    order: -1;
+  }
+}

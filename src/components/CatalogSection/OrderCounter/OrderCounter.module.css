@@ -1,0 +1,48 @@
+.counter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  background-color: #f2f6fa;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.btn {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--color-dark);
+  padding: 12px 18px;
+  line-height: 1;
+  transition: background-color 0.15s;
+}
+
+.btn:hover {
+  background-color: var(--color-yellow);
+}
+
+.count {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--color-dark);
+  min-width: 28px;
+  text-align: center;
+}
+
+.total {
+  background-color: var(--color-yellow);
+  color: var(--color-dark);
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 12px 20px;
+  border-radius: 8px;
+  white-space: nowrap;
+}

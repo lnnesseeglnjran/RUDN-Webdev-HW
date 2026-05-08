@@ -1,0 +1,27 @@
+.phoneInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: end;
+  font-size: clamp(14px, 1.6vw, 20px);
+}
+
+.phoneLink {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-weight: 700;
+  color: var(--color-light);
+  transition-duration: 0.2s;
+  text-decoration: none;
+}
+
+.phoneLink::before {
+  content: "";
+  background: url(/assets/icons/Vector.png) no-repeat;
+  width: 19px;
+  aspect-ratio: 1;
+}
+
+.phoneHours {
+  font-size: 0.65em;
+}

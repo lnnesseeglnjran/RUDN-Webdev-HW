@@ -1,0 +1,11 @@
+.item {
+  list-style: none;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  vertical-align: middle;
+  object-fit: cover;
+  display: block;
+}
